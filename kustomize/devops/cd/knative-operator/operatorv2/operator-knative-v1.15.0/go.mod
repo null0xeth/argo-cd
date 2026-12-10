@@ -13,7 +13,7 @@ require (
 	gocloud.dev v0.50.0
 	golang.org/x/mod v0.44.0
 	golang.org/x/oauth2 v0.38.0
-	google.golang.org/api v0.317.0
+	google.golang.org/api v0.318.0
 	istio.io/api v1.32.1
 	istio.io/client-go v1.32.1
 	k8s.io/api v0.37.4
