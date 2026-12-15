@@ -4,6 +4,6 @@ dependencies:
   version: 3.14.0
 - name: prometheus
   repository: https://prometheus-community.github.io/helm-charts
-  version: 31.2.0
-digest: sha256:5ed018060075a5f16bbc52d4c9e584ef0d8d5754457e852c9fa68d2ba5001c79
-generated: "2026-12-11T19:10:02.639911949Z"
+  version: 31.3.0
+digest: sha256:bd606d631502ba36bf1337b227ab309c13b4b1384753fb9d0ecbfd88040e8ebb
+generated: "2026-12-15T23:05:27.235877327Z"
